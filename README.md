@@ -13,7 +13,7 @@ La promotion apprentissage est répartie en deux groupes de TD — **TD AP3A** e
 | 3 | lun. 26 oct. 2026, 15:45–17:45 — P911 C | lun. 26 oct. 2026, 13:30–15:30 — P911 C |
 | 4 | jeu. 29 oct. 2026, 08:00–12:15 — P911 C | ven. 30 oct. 2026, 08:00–12:15 — P912 C |
 | 5 | ven. 27 nov. 2026, 08:00–10:00 — P916 C | ven. 27 nov. 2026, 10:15–12:15 — P916 C |
-| 6 | ven. 11 déc. 2026, 08:00–12:15 — P913 C | jeu. 10 déc. 2026, 08:00–12:15 — GA102 C |
+| 6 | ven. 11 déc. 2026, 08:00–12:15 — P913 C | jeu. 10 déc. 2026, 08:00–12:15 — P911 C |
 | 7 | mar. 26 janv. 2027, 10:15–12:15 — P911 C | mar. 26 janv. 2027, 08:00–10:00 — P912 C |
 | 8 | ven. 29 janv. 2027, 08:00–12:15 — P911 C | mer. 27 janv. 2027, 08:00–12:15 — P913 C |
 | 9 à 11 | à programmer | à programmer |
