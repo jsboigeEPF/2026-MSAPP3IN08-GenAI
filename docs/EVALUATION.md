@@ -34,14 +34,14 @@ La moyenne des évaluations des pairs forme 50 % de la note de soutenance et l'�
 
 ## Bonus des TPs
 
-Le module comprend deux [TPs réalisés par contribution à CoursIA](TPS-ET-BONUS.md). Pour chaque TP, le premier exercice corrigé constitue le rendu de base ; le deuxième et le troisième exercice acceptés valent chacun +0,5 point. Le bonus est plafonné à +1 point par TP, soit **+2 points maximum** sur le module.
+Le module comprend trois [TPs réalisés par contribution à CoursIA](TPS-ET-BONUS.md). Pour chaque TP, le premier exercice corrigé constitue le rendu de base ; le deuxième et le troisième exercice acceptés valent chacun +0,5 point. Le bonus est plafonné à +1 point par TP, soit **+3 points maximum** sur le module.
 
 La chaîne de calcul est :
 
 ```text
 note_soutenance = 50 % moyenne des pairs + 50 % évaluation de l'enseignant
 note_avant_bonus = note_soutenance + ajustement de taille du groupe
-note_finale = min(20, note_avant_bonus + bonus des deux TPs)
+note_finale = min(20, note_avant_bonus + bonus des trois TPs)
 ```
 
 Le bonus de TP est acquis par groupe et dépend des contributions acceptées et attribuables au groupe. La note finale reste comprise entre 0 et 20.
