@@ -1,0 +1,17 @@
+cas,id,contrelecture_ia,juge_brut_binaire,verdict_final_pipeline
+1,T39-baseline-longueur,1,1,1
+2,T03-baseline-longueur,0,1,1
+3,T27-structuree-longueur,1,1,0
+4,T40-structuree-longueur,0,1,1
+5,T35-baseline-lisibilite,0,1,1
+6,T36-baseline-lisibilite,1,1,1
+7,T30-structuree-lisibilite,1,1,1
+8,T20-structuree-lisibilite,1,0,0
+9,T16-baseline-registre,0,1,0
+10,T04-baseline-registre,0,0,0
+11,T09-structuree-registre,1,1,0
+12,T27-structuree-registre,1,1,0
+13,T36-baseline-ton,1,0,0
+14,T31-baseline-ton,1,1,1
+15,T28-structuree-ton,0,1,1
+16,T18-structuree-ton,0,1,1

@@ -12,14 +12,24 @@ Projet G15, « Cerise sur le ghetto ». **Sujet A6 confirmé par l’enseignant 
 
 **État : prototype et campagne fonctionnels ; validation humaine du juge en attente. Ce n’est pas encore une remise finale de soutenance.**
 
+## Mise à jour pour la soutenance (brouillon)
+
+- [Présentation V3 en PDF](slides/A6_Soutenance_v3.pdf) et [déroulé oral](slides/Script_oral_A6.md).
+- [Mini-démo de vote hors ligne](slides/Demo_A6.html) : télécharger le fichier et l’ouvrir dans un navigateur. Deux cas synthétiques issus de la campagne, réponse du juge révélée après le vote. La présentation reste utilisable seule.
+- [Contre-relecture exploratoire par IA](results/CONTRE_REVUE_IA.md), distincte des annotations humaines. Les taux publiés restent provisoires.
+
+La relecture humaine demandée reste à faire. Le suivi commun et le pilotage sont précisés ci-dessous.
+
 ## Groupe et contributions
 
-| Compte public | État de la contribution |
-|---|---|
-| @cliph94 | Porteur du fork ; préparation du corpus, du code, de la campagne et des documents avec l’assistance déclarée ci-dessous |
-| Second compte GitHub à confirmer | Membre du binôme G15 dans le classeur ; aucune contribution ni annotation humaine n’est attribuée artificiellement |
+Le binôme G15 a suivi ensemble l’avancement du projet A6.
 
-Chaque membre doit relire et comprendre le projet, réaliser sa propre contribution et la rendre visible dans Git. Le compte du second membre ne peut pas être deviné. Les noms civils et les adresses e-mail ne sont pas publiés dans ce dossier.
+| Compte public | Rôle dans le projet |
+|---|---|
+| @cliph94 | Pilotage des échanges avec l’IA, définition des consignes et demandes de correction du support. Porteur du fork. |
+| Second compte GitHub à confirmer | Suivi de l’avancement du projet avec l’autre membre du binôme. |
+
+Le prototype, le support et la contre-relecture exploratoire ont bénéficié de l’assistance IA décrite plus bas. Le suivi du projet ne compte pas comme une annotation humaine des 16 cas. Les noms civils et les adresses e-mail ne sont pas publiés dans ce dossier.
 
 ## Problématique
 

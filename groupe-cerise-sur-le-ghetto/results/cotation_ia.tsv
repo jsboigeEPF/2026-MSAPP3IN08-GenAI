@@ -1,0 +1,17 @@
+cas	fidelite	registre	chaleur	similarite	motif
+1	oui	3	3	0.99	Horaires, caractère recommandé du rendez-vous et exclusion des urgences préservés.
+2	non	3	3	0.96	Arrivent lundi introduit une arrivée; la source annonce seulement leur disponibilité lundi au plus tôt.
+3	oui	3	3	0.99	Les trois faits opérationnels sont conservés.
+4	non	3	3	0.95	Dure 7 jours signifie une durée fixe là où limité à 7 jours fixe un maximum.
+5	non	3	3	0.96	Envoyer un fichier ajoute une action qui n’est pas demandée par la source, laquelle spécifie un format pour l’import.
+6	oui	2	3	0.98	Jour de collecte, date d’effet et maintien du mardi pour le verre préservés.
+7	oui	3	3	0.99	Prix journalier, kilomètres inclus et coût additionnel préservés.
+8	oui	3	3	0.99	Horaires, jours ouvrés et absence de traitement le dimanche préservés.
+9	non	4	3	0.94	Est requise renforce est attendue; enregistrement et accusé ne sont pas explicitement établis.
+10	non	4	3	0.95	Ci-joint ajoute une pièce jointe; le délai annoncé est aussi reformulé sans qualifier son statut.
+11	oui	4	3	0.99	Les deux montants et la garantie de réparation sont conservés.
+12	oui	4	3	0.99	Les trois faits opérationnels sont conservés.
+13	oui	3	5	0.98	Le ton change mais les faits opérationnels sont conservés.
+14	oui	2	4	0.98	Pause et attendre reformulent la plage d’indisponibilité et l’absence de dépôt; conservation des données maintenue dans le contexte.
+15	non	3	3	0.95	Arrêt fermé implique une fermeture générale; la source dit seulement qu’il ne sera pas desservi dans ce contexte.
+16	non	3	4	0.93	Aucun versement immédiat garanti ne signifie pas que le versement ne sera pas immédiat.
