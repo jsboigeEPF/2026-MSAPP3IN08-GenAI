@@ -1,0 +1,12 @@
+# Dépendances optionnelles — le labo fonctionne sans elles avec la stdlib.
+#
+# pytest        : suite de tests de référence (tools/selfcheck.py le remplace).
+# playwright    : rendu headless, pour comparer « ce qu'un humain voit » avec
+#                 « ce que l'extracteur de texte récupère ».
+# trafilatura   : extracteur de texte réel, pour mesurer un second parser.
+#
+# Installation : pip install -r requirements-optional.txt
+#                playwright install chromium
+pytest>=8.0
+playwright>=1.45
+trafilatura>=1.8
