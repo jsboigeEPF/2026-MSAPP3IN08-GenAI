@@ -25,7 +25,7 @@ Ne renommez, ne déplacez et ne supprimez aucun fichier appartenant au dépôt o
 
 Si le groupe reste bloqué après avoir isolé le problème et documenté ses essais, ouvrez une [demande d'accompagnement](https://github.com/jsboigeEPF/2026-MSAPP3IN08-GenAI/issues/new?template=demande-accompagnement.yml) avec une reproduction minimale et un lien vers la branche ou la PR. N'attendez pas la dernière semaine pour signaler un blocage.
 
-Les deux TPs et leurs contributions au dépôt CoursIA suivent un flux séparé, décrit dans [TPs dans CoursIA et bonus](TPS-ET-BONUS.md).
+Les trois TPs et leurs contributions au dépôt CoursIA suivent un flux séparé, décrit dans [TPs dans CoursIA et bonus](TPS-ET-BONUS.md).
 
 ## 4. Contenu obligatoire du dossier
 

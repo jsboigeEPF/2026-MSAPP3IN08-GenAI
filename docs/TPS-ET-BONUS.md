@@ -1,6 +1,6 @@
 # TPs dans CoursIA et bonus
 
-Le module comprend **deux TPs**, réalisés **par groupe**. Chaque TP prend la forme d'une contribution du groupe au dépôt public [`jsboige/CoursIA`](https://github.com/jsboige/CoursIA) : votre groupe choisit un notebook autorisé, corrige ses exercices ouverts, vérifie son exécution puis propose son travail par Pull Request.
+Le module comprend **trois TPs**, réalisés **par groupe**. Chaque TP prend la forme d'une contribution du groupe au dépôt public [`jsboige/CoursIA`](https://github.com/jsboige/CoursIA) : votre groupe choisit un notebook autorisé, corrige ses exercices ouverts, vérifie son exécution puis propose son travail par Pull Request.
 
 ## Barème du bonus
 
@@ -12,7 +12,7 @@ Pour chaque TP :
 | 2 exercices | +0,5 point |
 | 3 exercices ou plus | +1 point maximum |
 
-Le plafond est donc de **+1 point par TP**, soit **+2 points maximum** sur l'ensemble du module. Le bonus s'ajoute après la note de soutenance et l'ajustement lié à la taille du groupe ; la note finale reste plafonnée à 20/20.
+Le plafond est donc de **+1 point par TP**, soit **+3 points maximum** sur l'ensemble du module. Le bonus s'ajoute après la note de soutenance et l'ajustement lié à la taille du groupe ; la note finale reste plafonnée à 20/20.
 
 ## Ce qui compte comme exercice corrigé
 
