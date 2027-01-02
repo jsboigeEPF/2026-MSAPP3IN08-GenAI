@@ -339,7 +339,7 @@ Reconstruire une scène ou un objet en 3D à partir de photos prises au téléph
 - **Extensions** : initialisation par un modèle génératif image vers 3D, compression des splats, comparaison avec NeRF.
 - **Faisabilité** : GPU nécessaire (Colab ou Kaggle gratuits) ; aucun coût d'API. Plan B : scènes publiques déjà calibrées et nombre de vues réduit.
 
-**CoursIA** : [Gaussian Splats : concepts](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/3D/Gen3D-03-Gaussian-Splats-Concepts-Python.ipynb) · [3DGS avec gsplat](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/3D/Gen3D-04-3DGS-From-Scratch-with-gsplat-Python.ipynb) · [3DGS : compromis](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/3D/Gen3D-05-3DGS-Optimization-Tradeoffs-Python.ipynb) · [NeRF](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/3D/Gen3D-01-NeRF-Depuis-Zero-Python.ipynb)
+**CoursIA** : [Gaussian Splats : concepts](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/3D/Gen3D-02-Gaussian-Splats-Concepts-Python.ipynb) · [3DGS avec gsplat](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/3D/Gen3D-02b-3DGS-From-Scratch-with-gsplat-Python.ipynb) · [3DGS : compromis](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/3D/Gen3D-02c-3DGS-Optimization-Tradeoffs-Python.ipynb) · [NeRF](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/3D/Gen3D-01-NeRF-Depuis-Zero-Python.ipynb)
 
 **Références** : [3D Gaussian Splatting](https://arxiv.org/abs/2308.04079) · [gsplat](https://arxiv.org/abs/2409.06765) · [NeRF](https://arxiv.org/abs/2003.08934)
 
